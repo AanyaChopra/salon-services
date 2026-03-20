@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Noir Beauté | Luxury Hair Salon</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-icon">⚜️</span>
+                <h1>Noir Beauté</h1>
+                <span class="logo-icon">⚜️</span>
+            </div>
+            <p class="tagline">Luxury Hair Atelier</p>
+            <div class="decorative-lines">
+                <span>✦</span>
+                <span>✧</span>
+                <span>✦</span>
+                <span>✧</span>
+                <span>✦</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <button class="nav-btn active" data-category="all">All Services</button>
+            <button class="nav-btn" data-category="haircut">Haircuts</button>
+            <button class="nav-btn" data-category="color">Hair Color</button>
+            <button class="nav-btn" data-category="styling">Styling</button>
+            <button class="nav-btn" data-category="treatment">Treatments</button>
+            <button class="nav-btn" data-category="bridal">Bridal</button>
+        </div>
+    </nav>
+
+    <!-- Search & Filter Section -->
+    <div class="search-section">
+        <div class="search-wrapper">
+            <input type="text" id="searchInput" placeholder="🔍 Search services..." class="search-input">
+            <select id="priceFilter" class="price-select">
+                <option value="all">All Prices</option>
+                <option value="under1000">Under ₹1000</option>
+                <option value="1000-3000">₹1000 - ₹3000</option>
+                <option value="3000-5000">₹3000 - ₹5000</option>
+                <option value="above5000">Above ₹5000</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="services-grid" id="servicesGrid"></div>
+
+    <!-- Booking Sidebar -->
+    <button class="booking-toggle" id="bookingToggle">
+        📅
+        <span class="booking-badge" id="bookingBadge">0</span>
+    </button>
+
+    <div class="booking-sidebar" id="bookingSidebar">
+        <div class="booking-header">
+            <h3>Your Appointments</h3>
+            <button class="close-booking" id="closeBooking">&times;</button>
+        </div>
+        <div class="booking-items" id="bookingItems">
+            <p class="empty-booking">No services selected<br>Choose your luxury treatment ✨</p>
+        </div>
+        <div class="booking-footer">
+            <div class="booking-total">
+                <span>Total:</span>
+                <span id="bookingTotal">₹0</span>
+            </div>
+            <button class="book-btn" id="bookBtn">Book Appointment</button>
+            <button class="clear-btn" id="clearBtn">Clear All</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+    <div class="toast" id="toast"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>✨ Noir Beauté - Where Elegance Meets Excellence ✨</p>
+        <p class="footer-note">📍 Open Daily: 10AM - 8PM | Call: +91 98765 43210</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
